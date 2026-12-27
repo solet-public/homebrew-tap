@@ -2,12 +2,12 @@
   "schema_version": 3,
   "channel_id": "stable",
   "repository": "https://github.com/solet-public/macos-bizops.git",
-  "release_tag": "release-2026-12-22-135848cbee24",
-  "commit": "135848cbee24435e4f50f27fb7fe5b1b37eccd5e",
-  "tree_hash": "0e1aad6562d015c942c28de6c51011baf3fe4a15",
-  "archive_sha256": "6998017c2375f999e7d39915a4f20cb99c0f07a9a945743b233501ad85762cd2",
+  "release_tag": "release-2026-12-27-1367d54173fc",
+  "commit": "1367d54173fc4afe4bb96b311eb1816ddf3b960f",
+  "tree_hash": "4f5c6c692f7d3167de9089fbb356e8182fcc34c7",
+  "archive_sha256": "b407be3ad38c5e9afe43ad7e209bdc7f8706e89f862b8eafe79af53078f667e4",
   "profile": "macos-bizops",
-  "provenance": {"bundle_name":"macos-bizops","manifest_sha256":"95d5b49ecf9ae731dd2e22e3666f7ee84ad44b0014acd3e88c49f2c020c14361","origin_id":"31bfa93c-fe20-4988-b019-f8186684e88e","platform":"local","provenance_sha256":"54852bd338ebbef92b1e73eb008c14509f0ae5f0bd7b3d42ab516ae5bfba700d","schema_version":1,"seed_id":"24f9b846-d5f8-5a3f-99f4-b5dac80e2761","source_commit":"9cf41dc2bbab2240eb7e24cb26534629ee9d26eb","source_date":"2026-12-22T07:19:32-07:00"},
-  "existing_install_contract": {"bundle_digest":"sha256:e60325e6029ca2d47e23eff034fd0cfb9050df6656c64bcbf43be739bc0c18fa","flow_id":"existing-install","flow_schema_version":1},
+  "provenance": {"bundle_name":"macos-bizops","manifest_sha256":"95d5b49ecf9ae731dd2e22e3666f7ee84ad44b0014acd3e88c49f2c020c14361","origin_id":"31bfa93c-fe20-4988-b019-f8186684e88e","platform":"local","provenance_sha256":"653956f53ffd0fa02973e93b3e895a9351519bec7d6e9a279b207dc80018e67f","schema_version":1,"seed_id":"0b702d31-41eb-50cf-beec-76251e536436","source_commit":"8cdce74d9dac174b7266b3cd52af9015221b260c","source_date":"2026-12-27T08:09:46-07:00"},
+  "existing_install_contract": {"bundle_digest":"sha256:b2f3f7a85adf4c67b40aaf21d22b2f350e448d76360bb8e393ced78924e34678","flow_id":"existing-install","flow_schema_version":1},
   "allowed_repository_migrations": []
 }
